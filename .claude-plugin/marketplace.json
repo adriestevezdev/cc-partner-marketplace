@@ -1,0 +1,22 @@
+{
+  "name": "cc-partner-marketplace",
+  "owner": {
+    "name": "CC Partner",
+    "email": "contacto@adriaestevez.com"
+  },
+  "metadata": {
+    "description": "Plugins y skills para construir software con IA - desde cero hasta produccion",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "cc-partner",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/adriestevezdev/cc-partner.git"
+      },
+      "description": "Skills para principiantes y devs: /empezar, /brainstorm, /planificar, /ejecutar",
+      "version": "0.1.0"
+    }
+  ]
+}
